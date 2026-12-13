@@ -1,0 +1,5 @@
+*.stl linguist-vendored
+*.STL linguist-vendored
+*.sdf linguist-vendored
+*.rviz linguist-vendored
+*.txt linguist-vendored
