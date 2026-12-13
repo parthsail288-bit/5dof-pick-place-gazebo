@@ -1,0 +1,66 @@
+{
+  "ball": {
+    "x": 0.020854812698894973,
+    "y": -0.20883041282056514,
+    "z": 0.788
+  },
+  "basket": {
+    "x": 0.21543404372299396,
+    "y": -0.13233029798582302,
+    "z": 0.77
+  },
+  "joints": {
+    "home": {
+      "base_rotation_joint": 0.0,
+      "shoulder_joint": 0.0,
+      "elbow_joint": 0.0,
+      "wrist_pitch_joint": 0.0,
+      "wrist_joint": 0.0
+    },
+    "pick_hover": {
+      "base_rotation_joint": -0.45,
+      "shoulder_joint": 0.09424777960769379,
+      "elbow_joint": 0.7539822368615503,
+      "wrist_pitch_joint": 0.08377580409572781,
+      "wrist_joint": 0.0
+    },
+    "pick": {
+      "base_rotation_joint": -0.45,
+      "shoulder_joint": 0.15707963267948966,
+      "elbow_joint": 1.2566370614359172,
+      "wrist_pitch_joint": 0.13962634015954636,
+      "wrist_joint": 0.0
+    },
+    "place_hover": {
+      "base_rotation_joint": 0.45,
+      "shoulder_joint": 0.09424777960769379,
+      "elbow_joint": 0.7539822368615503,
+      "wrist_pitch_joint": 0.08377580409572781,
+      "wrist_joint": 0.0
+    },
+    "place": {
+      "base_rotation_joint": 0.45,
+      "shoulder_joint": 0.12252211349000193,
+      "elbow_joint": 0.9801769079200154,
+      "wrist_pitch_joint": 0.10890854532444617,
+      "wrist_joint": 0.0
+    }
+  },
+  "gripper": {
+    "open": 0.8,
+    "closed": -0.15
+  },
+  "diagnostics": {
+    "score": 0.021824379079704415,
+    "predicted_finger_midpoint_m": [
+      0.020854812698894973,
+      -0.20883041282056514,
+      0.7880609165840646
+    ],
+    "ball_pose_m": [
+      0.020854812698894973,
+      -0.20883041282056514,
+      0.788
+    ]
+  }
+}

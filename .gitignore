@@ -1,0 +1,10 @@
+build/
+install/
+log/
+__pycache__/
+*.py[cod]
+backup_*/
+*.before_*
+*.swp
+*.mp4
+*.log

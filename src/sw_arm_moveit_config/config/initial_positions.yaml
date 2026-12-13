@@ -1,0 +1,9 @@
+# Default initial positions for sw_robot_arm's ros2_control fake system
+
+initial_positions:
+  base_rotation_joint: 0
+  elbow_joint: 0
+  gripper: 0
+  shoulder_joint: 0
+  wrist_joint: 0
+  wrist_pitch_joint: 0
