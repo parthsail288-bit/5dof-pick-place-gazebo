@@ -2,7 +2,7 @@
 
 > **End-to-End Robotics Simulation, Kinematic Calibration, Physics Grasp Solving, and Real-Time Computer Vision Telemetry in ROS 2 Jazzy & Gazebo Sim**
 
-[![ROS 2 Jazzy](https://docs.ros.org/en/jazzy/)][![Gazebo Sim](https://gazebosim.org/)][![Python 3.12](https://www.python.org/)][![OpenCV](https://opencv.org/)][![Release](https://github.com/parthsail288-bit/5dof-pick-place-gazebo/releases)]
+[![ROS 2 Jazzy](https://img.shields.io/badge/ROS_2-Jazzy-22314E?style=flat&logo=ros&logoColor=white)](https://docs.ros.org/en/jazzy/) [![Gazebo Sim](https://img.shields.io/badge/Simulator-Gazebo_Harmonic-FF6F00?style=flat)](https://gazebosim.org/) [![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/) [![OpenCV](https://img.shields.io/badge/Vision-OpenCV_HSV_%26_HUD-5C3EE8?style=flat&logo=opencv&logoColor=white)](https://opencv.org/) [![Release](https://img.shields.io/badge/Release-v1.0--working-brightgreen?style=flat)](https://github.com/parthsail288-bit/5dof-pick-place-gazebo/releases)
 
 ---
 ## 1. Project Overview
